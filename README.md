@@ -6,6 +6,7 @@ This is a class project for GMBA 634 at Gannon University. It is not paid or cli
 I explored three public datasets: NFL game totals by roof type, bank marketing response by job type, and US job openings by year. I picked them because they cover sports, marketing, and economics, and each one answers a decision question with a pivot I built in Excel.
 
 ## My datasets
+
 | Dataset | Publisher | My finding | Page |
 |---|---|---|---|
 | nfl-roof-totals | nflverse project | The NFL games are grouped by the roof types ranging from 2015 to 2026 with the dome average being 46.64, outdoors is 44.64 showing there is no significant change based on roof types. | https://kiradrios-bot.github.io/gmba634-term-project/datasets/nfl-roof-totals.html |
